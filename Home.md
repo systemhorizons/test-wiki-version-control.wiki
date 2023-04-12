@@ -17,5 +17,3 @@ Here is another edit at 16:46
 17:45  
 18:20  
 
-Manual edit
-
